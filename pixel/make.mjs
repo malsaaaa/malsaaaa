@@ -1,5 +1,5 @@
 // Draws the README's pixel art as SVG. Run from the repo root: node pixel/make.mjs
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 const FONT = {
   A: '01110 10001 10001 11111 10001 10001 10001', B: '11110 10001 11110 10001 10001 10001 11110', C: '01111 10000 10000 10000 10000 10000 01111',
   D: '11110 10001 10001 10001 10001 10001 11110', E: '11111 10000 10000 11110 10000 10000 11111', F: '11111 10000 10000 11110 10000 10000 10000',
@@ -66,10 +66,12 @@ for (const [file, label] of Object.entries({ stack: 'WHAT I WORK WITH', stats: '
 // Tools, as an inventory
 {
   const tools = ['FLUTTER', 'DART', 'KOTLIN', 'JAVA', 'REACT', 'NEXT.JS', 'TYPESCRIPT', 'TAILWIND', 'NODE.JS', 'EXPRESS', 'LARAVEL', 'PHP', 'PYTHON', 'FLASK', 'FIREBASE', 'POSTGRESQL', 'PRISMA', 'MONGODB', 'MYSQL', 'GIT', 'ACTIONS', 'DOCKER', 'VITE', 'ELECTRON']
-  const hues = [C.teal, C.orange, C.yellow, '#a78bfa']
-  const cols = 4, cw = 212, ch = 40, W = cols * cw + 16, H = Math.ceil(tools.length / cols) * ch + 16
+  // Official logos (Devicon, MIT), embedded because GitHub does not let an SVG load other files.
+  const file = { TAILWIND: 'tailwindcss', 'NODE.JS': 'nodejs', 'NEXT.JS': 'nextjs', ACTIONS: 'githubactions', VITE: 'vitejs' }
+  const logo = (t, x, y) => `<image x="${x}" y="${y}" width="24" height="24" href="data:image/svg+xml;base64,${readFileSync(new URL(`logos/${file[t] ?? t.toLowerCase()}.svg`, import.meta.url)).toString('base64')}"/>`
+  const cols = 4, cw = 212, ch = 48, W = cols * cw + 16, H = Math.ceil(tools.length / cols) * ch + 16
   let s = panel(0, 0, W, H, C.bg, 8)
-  tools.forEach((t, i) => { const x = 8 + (i % cols) * cw, y = 8 + Math.floor(i / cols) * ch; s += panel(x + 4, y + 4, cw - 8, ch - 8, C.panel) + rect(x + 16, y + 14, 12, 12, hues[i % 4]) + text(t, x + 40, y + 13, 2, C.text) })
+  tools.forEach((t, i) => { const x = 8 + (i % cols) * cw, y = 8 + Math.floor(i / cols) * ch; s += panel(x + 4, y + 4, cw - 8, ch - 8, C.panel) + panel(x + 10, y + 8, 32, 32, C.text) + logo(t, x + 14, y + 12) + text(t, x + 52, y + 17, 2, C.text) })
   save('tools.svg', svg(W, H, 'Tools: ' + tools.join(', ').toLowerCase(), s))
 }
 // Divider
