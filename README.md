@@ -17,7 +17,7 @@ I'm a software developer focused on full-stack and AI-assisted development, buil
 <h2 align="center"><img src="pixel/h-stack.svg" alt="What I work with" /></h2>
 
 <p align="center">
-  <img src="pixel/tools.svg" width="864" alt="My tools, listed by area below" />
+  <img src="pixel/tools-logos.svg" width="864" alt="My tools, listed by area below" />
 </p>
 
 | Area | Tools |

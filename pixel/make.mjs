@@ -72,7 +72,7 @@ for (const [file, label] of Object.entries({ stack: 'WHAT I WORK WITH', stats: '
   const cols = 4, cw = 212, ch = 48, W = cols * cw + 16, H = Math.ceil(tools.length / cols) * ch + 16
   let s = panel(0, 0, W, H, C.bg, 8)
   tools.forEach((t, i) => { const x = 8 + (i % cols) * cw, y = 8 + Math.floor(i / cols) * ch; s += panel(x + 4, y + 4, cw - 8, ch - 8, C.panel) + panel(x + 10, y + 8, 32, 32, C.text) + logo(t, x + 14, y + 12) + text(t, x + 52, y + 17, 2, C.text) })
-  save('tools.svg', svg(W, H, 'Tools: ' + tools.join(', ').toLowerCase(), s))
+  save('tools-logos.svg', svg(W, H, 'Tools: ' + tools.join(', ').toLowerCase(), s))
 }
 // Divider
 save('water.svg', svg(880, 32, 'water', water(880, 0, 32) + koi(420, 2, 4)))
