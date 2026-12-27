@@ -17,17 +17,13 @@ I'm a software developer focused on full-stack and AI-assisted development, buil
 <h2 align="center"><img src="pixel/h-stack.svg" alt="What I work with" /></h2>
 
 <p align="center">
-  <img src="pixel/tools-logos.svg" width="864" alt="My tools, listed by area below" />
+  <img src="pixel/tools-logos.svg" width="864" alt="My tools: Flutter, Dart, Kotlin, Java, React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, Laravel, PHP, Python, Flask, Firebase, PostgreSQL, Prisma, MongoDB, MySQL, Git, GitHub Actions, Docker, Vite, Electron" />
 </p>
 
-| Area | Tools |
-| :--- | :--- |
-| Mobile | Flutter and Dart, Android (Kotlin and Java) |
-| Web front end | React, Next.js, TypeScript, Tailwind CSS, HTML, CSS, JavaScript |
-| Back end | Node.js and Express, Laravel (PHP), Flask (Python), Firebase |
-| Data | PostgreSQL and Prisma, MongoDB, MySQL, Firestore |
-| Tools | Git and GitHub Actions, Docker, Vite, Electron |
-| AI | Claude Code, Codex, Copilot, OpenCode, Antigravity |
+<p align="center">
+  <b>Also:</b> HTML, CSS, JavaScript<br />
+  <b>AI tools:</b> Claude Code, Codex, Copilot, OpenCode, Antigravity
+</p>
 
 ## <img src="pixel/h-stats.svg" alt="GitHub stats" />
 
