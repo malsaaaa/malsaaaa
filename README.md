@@ -1,6 +1,8 @@
-# Hi, I'm Syed Danish 👋
+<p align="center">
+  <img src="pixel/header.svg" width="880" alt="Syed Danish, software developer: full-stack and AI-assisted" />
+</p>
 
-I'm an aspiring software developer focused on full-stack and AI-assisted development, building useful software and learning something new with every project.
+I'm a software developer focused on full-stack and AI-assisted development, building useful software and learning something new with every project.
 
 **Portfolio:** [malsa.dev](https://malsa.dev)
 
@@ -10,13 +12,13 @@ I'm an aspiring software developer focused on full-stack and AI-assisted develop
   </a>
 </p>
 
----
+<img src="pixel/water.svg" width="100%" alt="" />
 
-<h2 align="center">What I work with</h2>
+<h2 align="center"><img src="pixel/h-stack.svg" alt="What I work with" /></h2>
 
-<table align="center">
-  <tr>
-    <td valign="middle">
+<p align="center">
+  <img src="pixel/tools.svg" width="864" alt="My tools, listed by area below" />
+</p>
 
 | Area | Tools |
 | :--- | :--- |
@@ -27,21 +29,14 @@ I'm an aspiring software developer focused on full-stack and AI-assisted develop
 | Tools | Git and GitHub Actions, Docker, Vite, Electron |
 | AI | Claude Code, Codex, Copilot, OpenCode, Antigravity |
 
-</td>
-    <td valign="middle" align="center">
-      <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,react,nextjs,ts,tailwind,nodejs,express,php,laravel,python,flask,firebase,postgres,prisma,mongodb,mysql,git,githubactions,docker,vite,electron&perline=4" alt="My tools" />
-    </td>
-  </tr>
-</table>
-
-## GitHub stats
+## <img src="pixel/h-stats.svg" alt="GitHub stats" />
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=malsaaaa&theme=github_dark" alt="My most used languages" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=malsaaaa&theme=github_dark" alt="My repos per language" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=malsaaaa&theme=nord_dark" alt="My most used languages" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=malsaaaa&theme=nord_dark" alt="My repos per language" width="48%" />
 </p>
 
-## Featured projects
+## <img src="pixel/h-projects.svg" alt="Featured projects" />
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
@@ -54,7 +49,7 @@ I'm an aspiring software developer focused on full-stack and AI-assisted develop
 
 I also built **Opistello OMS**, an order management system for a Malaysian sales team, covering orders, inventory, shipping, finance and reporting. The source code is private, and you can see screenshots and a walkthrough on my [portfolio](https://malsa.dev).
 
-## More projects
+## <img src="pixel/h-more.svg" alt="More projects" />
 
 - [RankIt](https://github.com/malsaaaa/RankIt): community Top-10 ranking app with drag-and-drop voting (Flutter)
 - [SafeCampus](https://github.com/malsaaaa/SafeCampus): campus safety admin dashboard (Firebase, PHP)
@@ -63,7 +58,7 @@ I also built **Opistello OMS**, an order management system for a Malaysian sales
 - [Investigative Reporting](https://github.com/malsaaaa/Investigative-Reporting): group-assignment website on cybercrime in Malaysia
 - [Vehicle Loan Calculator](https://github.com/malsaaaa/VehicleLoanCalculator): Android loan estimator (Java)
 
-## Currently
+## <img src="pixel/h-now.svg" alt="Currently" />
 
 - **Learning:** secure backend design and testing, and getting more comfortable with TypeScript and AI tooling
 - **Building:** CHRISTINA AI, a personal AI desktop assistant for Windows with voice and text chat, a 3D avatar, and support for multiple AI models (OpenAI, Anthropic, Gemini and local Ollama)
@@ -72,7 +67,7 @@ I also built **Opistello OMS**, an order management system for a Malaysian sales
 - **Based in:** Malaysia
 - **Fun fact:** I built a Windows screenshot manager because I kept losing my screenshots.
 
----
+<img src="pixel/water.svg" width="100%" alt="" />
 
 📫 The best way to reach me is through my [portfolio](https://malsa.dev).
 
